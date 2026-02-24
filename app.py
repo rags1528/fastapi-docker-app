@@ -18,7 +18,7 @@ app = FastAPI(title="Single File FastAPI")
 
 @app.get("/")
 def hello():
-    return {"message": "Hello World 🚀"}
+    return {"message": "CI/CD is working 🚀"}
 
 # Run server using env port + host
 if __name__ == "__main__":
